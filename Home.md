@@ -1,4 +1,4 @@
-Welcome to the Burp-Non-HTTP-Extension wiki!
+Below are the steps to *hopefully* get you up and running quickly.
 
 ##Basic Set Up for mobile testing. (testing on two machines) 
 
