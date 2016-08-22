@@ -55,7 +55,7 @@ Connection from  192.168.1.224 to port 15000
 Now you should have Server IP address, Server Ports, and Hostnames. You can now create proxy listeners for these services.
 
 1. On the NoPE Proxy -> Server Config Tab: Enter the Server Address you found above, enter the Server Port as found above, and the listener port should be the same as the server port.
-1. If the service is SSL then select the SSL checkbox. 
+1. If the service is SSL then select the SSL checkbox. *[Ensure you have burp's CA properly configured](https://github.com/summitt/Burp-Non-HTTP-Extension/wiki/Intercepting-SSL-Traffic-with-NoPE).*
 1. Click Add
 1. Click Enable from the table row of the newly created proxy listener.
 1. Restart your mobile or thin client application and ensure that that requests are flowing into the TCP History tab.
