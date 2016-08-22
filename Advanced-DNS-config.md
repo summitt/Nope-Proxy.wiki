@@ -1,18 +1,18 @@
 ##Spoofing DNS on the same computer as the client
 
-If you want to have the NoPE DNS server resolve real hostnames from a different DNS server than the system DNS then you must add the below command options when you start burp. 
+If you want to have the NoPE DNS server resolve real hostnames from a different DNS server than the preconfigure DNS server inside NoPE (i.e. google's DNS at 8.8.8.8), Then you need to add or modify one of NoPE's properties files. 
 
-This is useful if you need to set the System DNS to point to the NoPE proxy and have the NoPE proxy resolve real IP addresses. This allows you to test the client on the same machine that's running the NoPE proxy. 
+***Note this change only has an affect when "Use the Above 'DNS Response IP' ..." is unchecked.***
 
-```
--Dsun.net.spi.nameservice.nameservers=208.67.222.222 
--Dsun.net.spi.nameservice.provider.1=dns,sun
-```
-
-You can run burp like this:
+1. Navigate to the following Path (windows or *NIX). ```~/.NoPEProxy/```
+1. Edit the dns.properties file.
+1. Add or Modify the variable **extDNS** to your specific DNS server. 
 
 ```
-$ java -jar -Dsun.net.spi.nameservice.nameservers=208.67.222.222 \
--Dsun.net.spi.nameservice.provider.1=dns,sun \
-suite.jar
+#Thu Aug 11 12:12:52 CDT 2016
+autoStart=false
+interface=0
+dnsport=53
+extDNS=208.67.222.222
 ```
+
