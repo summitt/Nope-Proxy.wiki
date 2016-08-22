@@ -1,4 +1,3 @@
-##Spoofing DNS on the same computer as the client
 
 If you want to have the NoPE DNS server resolve real hostnames from a different DNS server than the preconfigure DNS server inside NoPE (i.e. google's DNS at 8.8.8.8), Then you need to add or modify one of NoPE's properties files. 
 
