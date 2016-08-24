@@ -35,7 +35,7 @@ def mangle(input,isC2S):
 ```
 
 ### NoPE won't start and extension never loads in Burp.
-The most likely reason is the Traffic Database has been corrupted. To fix this issue just delete it and restart NoPE. The database is located in ```~/NoPEProxy/requests.sqlite```
+The most likely reason is the Traffic Database has been corrupted. To fix this issue just delete it and restart NoPE. The database is located in ```~/.NoPEProxy/requests.sqlite```
 
 
 
