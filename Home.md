@@ -2,9 +2,9 @@ Below are the steps to *hopefully* get you up and running quickly.
 
 ##Basic Set Up for mobile testing. (testing on two machines) 
 
-If you're testing a mobile device of client on a separate machine then all you need to do is follow these few steps:
+If you're testing a mobile device or client on a separate machine then all you need to do is follow these few steps:
 
-1. Set the DNS on the client machine of device to the same IP address that is running BurpSuite and the NoPE Proxy Extension.
+1. Set the DNS on the client machine (i.e. iphone) to the same IP address that is running BurpSuite and the NoPE Proxy Extension.
 1. On the NoPE Proxy -> Server Config Tab: Select the correct interface from the list. Your current IP address should automatically populate into the 'DNS Response IP' input box.
 1. On the NoPE Proxy -> Server Config Tab: Enter the correct port number. *If your on *NIX then you will need to run Burp as root to be able to enable lower numbered ports like 53, 80, 443.*
 1. On the NoPE Proxy -> Server Config Tab: Click Start DNS.
