@@ -1,8 +1,6 @@
 # Nope-Tests
 
-All code used in this example can be downloaded [here](https://github.com/summitt/Nope-Tests)
-
-You can use these files to test creating your own protocol decoders in python to convert binary protocols into human readable formates before sending to the interceptor. After modification in the interceptor they will be encoded back into the binary protocol the server is expecting.
+All code used in this example can be downloaded [here](https://github.com/summitt/Nope-Tests). You can use these files to test creating your own protobuf protocol decoders in python to convert binary protocols into human readable formats before sending to the interceptor. After modification in the interceptor they will be encoded back into the binary protocol the server is expecting.
 
 
 Steps:
