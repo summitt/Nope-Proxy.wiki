@@ -9,4 +9,6 @@ NoPE is designed to use Burp's CA to sign certificates that it generates. For th
 Thats it. You should never have to do that again until you upgrade burp.
 
 
-Now when you create an non-HTTP listener in NoPE you can select the SSL checkbox before adding it to the listener table. Note that this checkbox is not modifiable after the listener is created. Once you create a SSL listener you must delete it or disable it before you can create create a non-ssl listener on the same port. 
+Now when you create an non-HTTP listener in NoPE you can select the SSL checkbox before adding it to the listener table. Note: You cannot downgrade an SSL listener to non-SSL if the listener is enabled. You can uncheck 'enable' and the SSL checkbox will be editable again. 
+
+![](http://i.imgur.com/xpJzvJ6.png)
