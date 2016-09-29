@@ -24,7 +24,7 @@ Steps:
 
  ![](http://i.imgur.com/rCGIJho.png)
  
-##Now we need to use the python Mangler to decode the data for use so that it is easier to edit in the interceptor. 
+##Now we need to use the python Mangler to decode the data for us so that it is easier to edit in the interceptor. 
 1. copy addressbook.proto to the same folder you ran Burp from.
 1. Add the following python code to the python Mangler and update **path2protoc** with your path to the protoc command. Download protoc [here for your distro](https://github.com/google/protobuf/releases).
  ```
