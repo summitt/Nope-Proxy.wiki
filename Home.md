@@ -1,6 +1,6 @@
 Below are the steps to *hopefully* get you up and running quickly.
 
-##Basic Set Up for mobile testing. (testing on two machines) 
+## Basic Set Up for mobile testing. (testing on two machines) 
 
 If you're testing a mobile device or client on a separate machine then all you need to do is follow these few steps:
 
@@ -11,7 +11,7 @@ If you're testing a mobile device or client on a separate machine then all you n
 1. On the NoPE Proxy -> Server Config Tab: Click the 'Add 80 & 443 to Burp' button. This will add the HTTP invisible proxies into burp. *If your on *NIX then you will need to run Burp as root to be able to enable lower numbered ports like 53, 80, 443.*
 1. If the application you're testing is not using any binary protocols then your done.  
 
-##Basic Set Up for local client. (testing on a single machine)
+## Basic Set Up for local client. (testing on a single machine)
 NoPE proxy will automatically resolve real host names using the Google DNS server (8.8.8.8). This means you can set you're test machine's DNS server to 127.0.0.1 and NoPE will handle DNS for your system and still be able to resolve real IP addresses. Follow these steps to set up single host testing.
 
 1. On you test machine set the system DNS server to 127.0.0.1
