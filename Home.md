@@ -32,6 +32,10 @@ These steps assume you have one of the above configurations already setup and ru
 
 Now that you have hostnames you need the IP addresses. If your Running everything client side (single machine config) then the DNS History will have the correct IP address. If your running off two machines then you can just ping that hostname to get the real IP address. 
 
+Getting the ports it's trying to connect to can be achieved by navigating to Nope Proxy's DNS History tab. Start the port monitor by clicking the green button on the right. This will display the device's ip address, connected port number and either TCP or UDP depending on the protocol the device used to connect. 
+
+__Alternate Method to get connecting ports (old method) or if the pcap__
+
 Getting the ports its trying to connect to can be achieved by running [lister.py](https://raw.githubusercontent.com/summitt/lister/master/lister.py).
 
 1. Run [lister.py](https://raw.githubusercontent.com/summitt/lister/master/lister.py) as follows:
@@ -52,11 +56,13 @@ Connection from  192.168.1.224 to port 49152
 Connection from  192.168.1.224 to port 15000
 ```
 
+### Putting it all together
 Now you should have Server IP address, Server Ports, and Hostnames. You can now create proxy listeners for these services.
 
 1. On the NoPE Proxy -> Server Config Tab: Enter the Server Address you found above, enter the Server Port as found above, and the listener port should be the same as the server port.
 1. If the service is SSL then select the SSL checkbox. *[Ensure you have burp's CA properly configured](https://github.com/summitt/Burp-Non-HTTP-Extension/wiki/Intercepting-SSL-Traffic-with-NoPE).*
 1. Click Add
+1. If the protocol was UDP then select this checkbox in the table. (SSL is not available for UDP traffic)
 1. Click Enable from the table row of the newly created proxy listener.
 1. Restart your mobile or thin client application and ensure that that requests are flowing into the TCP History tab.
 
